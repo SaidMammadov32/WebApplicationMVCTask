@@ -1,0 +1,20 @@
+﻿<h1>Masinlar</h1>
+
+
+@if (ViewBag.IsSuccess == true)
+{
+    <p style="color: green;">Success</p>
+}
+else
+{
+    <p style="color: red;">Fail</p>
+}
+
+<ul>
+    @foreach (var car in (List<string>)ViewData["Cars"])
+    {
+        <li>@car</li>
+    }
+</ul>
+
+<a href="Home/Message">Go Message</a>
